@@ -1,0 +1,32 @@
+{
+  "pack": {
+    "byteSha256": "883630c9bc81f9845106f7296375d5737a0ee1a94626850ec9767b47d7e271c2",
+    "stateRoot": "sha256-570dfef4a568dacb21b199e6d00cfc9459b1ac77aa9552227fb2345f777eb901"
+  },
+  "rules": {
+    "decimal": {
+      "query": "decimal comma",
+      "note": "notes/decimal.md",
+      "bundle": "proof/query.json",
+      "objectId": "sha256-d46adade08ed38f0f7476e4236f596363778072fa4b01715b64c759eb90c9d7c",
+      "noteSha256": "9ebb4dcfb206fc6cd1f7ef697fd19483ec2b3e621406b339db30ac1a2631969a",
+      "bundleSha256": "bf6863b7147f4cf2d2ebd8d87dae833352985effba7a0cec72c1318a6100a301"
+    },
+    "separator": {
+      "query": "one column",
+      "note": "notes/separator.md",
+      "bundle": "proof/separator.json",
+      "objectId": "sha256-3bb65f642187cb02a88e983ba2ccd5322a63b5db77991139a16b0567b13fe1df",
+      "noteSha256": "1348aab5a36c3082b5b6a3509c59b75fa942f7c1f0ac8f402eb7683ff277f643",
+      "bundleSha256": "6d4ba9f26cbe7c9ca855d17b5236add6abf5176fd700c74c0b8ec1157c761364"
+    },
+    "multiline": {
+      "query": "phantom record",
+      "note": "notes/multiline.md",
+      "bundle": "proof/multiline.json",
+      "objectId": "sha256-5cfbacc788adcafd3260b233f071890cb307d253a746ffa329987f6e655900d3",
+      "noteSha256": "82c1aba7db2dfd9d3f05f5136e444d8c092bc79bd981dc991fea48986d318de9",
+      "bundleSha256": "6de06df44c157a10bb8beb6ca298828c158aefeaff8a37127ac5dd8c8114e181"
+    }
+  }
+}

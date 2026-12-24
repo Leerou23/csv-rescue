@@ -1,5 +1,6 @@
 import json, os, subprocess, tempfile
 from pathlib import Path
+from evidence import EXCERPTS
 
 def search(config):
     with subprocess.Popen(['knolo-mcp', '--config', str(config)], stdin=subprocess.PIPE,
@@ -24,6 +25,9 @@ def search(config):
                          arguments=dict(mountId='files', query=query)), n)
             hits = json.loads(result["content"][0]["text"])["hits"]
             assert hits and "notes/" + expected in hits[0]["excerpt"], query
+            rule = json.loads(Path("rules.json").read_text())["rules"][Path(expected).stem]
+            assert rule["query"] == query and hits[0]["objectId"] == rule["objectId"]
+            assert EXCERPTS[Path(expected).stem] in hits[0]["excerpt"]
             print(query, "->", expected)
         server.stdin.close()
 
