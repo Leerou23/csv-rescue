@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@knolo/box": "^0.1.4",
+    "@knolo/cli": "^6.2.11",
+    "@knolo/mcp": "^0.2.4"
+  },
+  "name": "csv-rescue",
+  "private": true,
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "python3 -m unittest -v && python3 check.py sample.csv && python3 smoke.py"
+  }
+}
